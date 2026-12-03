@@ -1,60 +1,149 @@
-# Hello, I'm CHANGEME
-<a href="https://www.linkedin.com/in/prayuj-acharya/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+# 👨‍💻 Hello, I'm Prayuj Acharya
 
-[Brief Introduction - Remove this afterwards]
+### Cybersecurity | SOC Operations | Threat Detection | Security Analytics
 
-I am a recent graduate with a profound interest in technology and a dedication to solving complex problems.
+<p align="left">   <a href="https://www.linkedin.com/in/prayuj-acharya/">     <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />   </a>   <img src="https://img.shields.io/badge/Focus-SOC%20%26%20Detection-red?style=for-the-badge" />   <img src="https://img.shields.io/badge/Status-Hands--On%20Labs-success?style=for-the-badge" /> </p>
 
-## Objective
-[Provide Objective - Remove this afterwards]]
+---
 
-My journey in computer science has led me to develop a passion for cybersecurity, and I am now eager to transition into this field, specifically aiming to join a Security Operations Center (SOC) as a Tier 1 Analyst.
+## 🛡️ About Me
 
-## Skills
-[Provide skills and associated project. Make sure to hyperlink the project - Remove this afterwards]]
+I'm a cybersecurity professional with experience in security product support, threat detection, SIEM analysis, and enterprise security technologies.
 
-| Skill                                         | Associated Project         |
-|-----------------------------------------------|----------------------------|
-| SIEM Implementation and Log Analysis          | <a href="https://google.com">Detection Lab</a>|
-| Network Traffic Monitoring and Attack Detection | <a href="https://google.com">Detection Lab</a>|
-| Security Automation with Shuffle SOAR         | SOC Automation Lab|
-| Incident Response Planning and Execution      | SOC Automation Lab|
-| Case Management with TheHive                  | SOC Automation Lab|
-| Scripting and Automation for Threat Mitigation | SOC Automation Lab|
+My experience includes working with security solutions such as **Zscaler, Splunk, Sumo Logic, and deception technology**, investigating security events, analyzing logs, researching threats, and supporting enterprise security environments.
 
-## Tools
-[Provide tools and break them down into categories. Use ChatGPT to help create the link - Remove this afterwards]]
+This repository is my hands-on cybersecurity portfolio, where I document practical SOC labs, detection engineering experiments, security investigations, and automation projects.
 
-### Network
-<div>
-    <img src="https://img.shields.io/badge/-Wireshark-1679A7?&style=for-the-badge&logo=Wireshark&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Suricata-EF3B2D?&style=for-the-badge&logo=Suricata&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Zeek-777BB4?&style=for-the-badge&logo=Zeek&logoColor=white" />
-</div>
+My goal is to continuously strengthen my technical skills in **Security Operations, Threat Detection, Threat Hunting, and Detection Engineering** through practical, real-world scenarios.
 
-### Endpoint
-<div>
-    <img src="https://img.shields.io/badge/-Microsoft_Defender_for_Endpoint-00A4EF?&style=for-the-badge&logo=Microsoft&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Velociraptor-4B275F?&style=for-the-badge&logo=Velociraptor&logoColor=white" />
-</div>
+---
 
-### SIEM
-<div>
-    <img src="https://img.shields.io/badge/-Microsoft_Sentinel-0078D4?&style=for-the-badge&logo=Microsoft&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Splunk-000000?&style=for-the-badge&logo=Splunk&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Elastic-005571?&style=for-the-badge&logo=Elastic&logoColor=white" />
-</div>
+## 🎯 Repository Objectives
 
-## Certifications
-[Provide certifications that you have obtained. Use ChatGPT to help create the link - Remove this afterwards]]
-<div>
-<img src="https://img.shields.io/badge/-Security%2B-FF0000?&style=for-the-badge&logo=CompTIA&logoColor=white" />
-<img src="https://img.shields.io/badge/-Network%2B-007ACC?&style=for-the-badge&logo=CompTIA&logoColor=white" />
-<img src="https://img.shields.io/badge/-A%2B-4D4D4D?&style=for-the-badge&logo=CompTIA&logoColor=white" />
-<img src="https://img.shields.io/badge/-CDSA-006400?&style=for-the-badge&logoColor=white" />
-<img src="https://img.shields.io/badge/-CCD-000080?&style=for-the-badge&logoColor=white" />
-</div>
+This repository is dedicated to building and documenting practical cybersecurity projects that demonstrate my ability to:
 
-## Projects
-- Detection Lab
-- SOC Automation Project
+- Monitor and analyze security events using SIEM platforms.
+- Investigate suspicious activities and identify potential threats.
+- Develop and test detection rules and queries.
+- Analyze network traffic and detect malicious behavior.
+- Perform threat hunting using security telemetry.
+- Automate security workflows and repetitive SOC tasks.
+- Document security investigations and incident response procedures.
+
+---
+
+## 🧪 Cybersecurity Projects
+
+A collection of hands-on labs and projects that I am developing and documenting.
+
+| Project                                                             | Description                                                                      | Status         |
+| ------------------------------------------------------------------- | -------------------------------------------------------------------------------- | -------------- |
+| 🔍 [SOC Detection Lab](./projects/soc-detection-lab/)               | SIEM deployment, log collection, alert monitoring, and detection engineering.    | 🟡 In Progress |
+| 🌐 [Network Traffic Analysis](./projects/network-traffic-analysis/) | Network packet analysis, suspicious traffic investigation, and attack detection. | 🔜 Planned     |
+| 🎯 [Threat Hunting Lab](./projects/threat-hunting/)                 | Threat hunting exercises using security logs, indicators, and MITRE ATT&CK.      | 🔜 Planned     |
+| ⚙️ [SOC Automation Lab](./projects/soc-automation/)                 | Security workflow automation and SOAR integrations.                              | 🔜 Planned     |
+| 🧠 [Detection Engineering](./projects/detection-engineering/)       | Writing, testing, and improving detection rules for different attack techniques. | 🔜 Planned     |
+| 🕵️ [Threat Intelligence Lab](./projects/threat-intelligence/)      | IOC research, threat analysis, and adversary behavior investigation.             | 🔜 Planned     |
+
+*Project statuses will be updated as labs are developed and documented.*
+
+---
+
+## 🧰 Technical Skills & Tools
+
+### 📊 SIEM & Security Analytics
+
+<p>   <img src="https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white" />   <img src="https://img.shields.io/badge/Sumo_Logic-000099?style=for-the-badge&logo=sumologic&logoColor=white" />   <img src="https://img.shields.io/badge/Microsoft_Sentinel-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />   <img src="https://img.shields.io/badge/Elastic-005571?style=for-the-badge&logo=elastic&logoColor=white" />   <img src="https://img.shields.io/badge/Wazuh-1679A7?style=for-the-badge&logoColor=white" /> </p>
+
+### 🌐 Network Security & Traffic Analysis
+
+<p>   <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />   <img src="https://img.shields.io/badge/Suricata-EF3B2D?style=for-the-badge&logoColor=white" />   <img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logoColor=white" />   <img src="https://img.shields.io/badge/Zscaler-0090D0?style=for-the-badge&logoColor=white" /> </p>
+
+### 🖥️ Endpoint & Identity Security
+
+<p>   <img src="https://img.shields.io/badge/Microsoft_Defender-00A4EF?style=for-the-badge&logo=microsoft&logoColor=white" />   <img src="https://img.shields.io/badge/CrowdStrike-FC0000?style=for-the-badge&logo=crowdstrike&logoColor=white" />   <img src="https://img.shields.io/badge/Active_Directory-003366?style=for-the-badge&logo=microsoft&logoColor=white" />   <img src="https://img.shields.io/badge/Entra_ID-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />   <img src="https://img.shields.io/badge/Okta-007DC1?style=for-the-badge&logo=okta&logoColor=white" /> </p>
+
+### 🔎 Vulnerability Assessment & Penetration Testing
+
+<p>   <img src="https://img.shields.io/badge/Nessus-00AEEF?style=for-the-badge&logoColor=white" />   <img src="https://img.shields.io/badge/Qualys-ED2E26?style=for-the-badge&logoColor=white" />   <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logoColor=white" />   <img src="https://img.shields.io/badge/OpenVAS-4B8B3B?style=for-the-badge&logoColor=white" /> </p>
+
+### 💻 Scripting & Query Languages
+
+<p>   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />   <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" />   <img src="https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white" />   <img src="https://img.shields.io/badge/KQL-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" /> </p>
+
+---
+
+## 🧠 Areas of Interest
+
+- Security Operations Center (SOC)
+- Threat Detection & Analysis
+- Threat Hunting
+- Detection Engineering
+- SIEM Implementation & Log Analysis
+- MITRE ATT&CK Framework
+- Network Security Monitoring
+- Endpoint Detection & Response (EDR)
+- Security Automation & SOAR
+- Threat Intelligence
+- Deception Technology
+
+---
+
+## 🎓 Certifications
+
+<p>   <img src="https://img.shields.io/badge/ISC2-Certified%20in%20Cybersecurity-003366?style=for-the-badge&logo=isc2&logoColor=white" />  <img src="https://img.shields.io/badge/CEH-red?style=for-the-badge" />
+<img src="https://img.shields.io/badge/CPTE-444444?style=for-the-badge" />   <img src="https://img.shields.io/badge/Sophos-Central%20Detection%20%26%20Response-0085CA?style=for-the-badge&logo=sophos&logoColor=white" />   <img src="https://img.shields.io/badge/Zscaler-Zero%20Trust%20Certified%20Architect-0090D0?style=for-the-badge" />   <img src="https://img.shields.io/badge/CompTIA-A%2B-EA1D25?style=for-the-badge&logo=comptia&logoColor=white" />   <img src="https://img.shields.io/badge/Fortinet-NSE%20Level%201-EE3124?style=for-the-badge&logo=fortinet&logoColor=white" /> 
+<img src="https://img.shields.io/badge/CompTIA-Security%2B%20(In%20Progress)-E11D48?style=for-the-badge&logo=comptia&logoColor=white" /> <img src="https://img.shields.io/badge/Microsoft-SC--200%20(In%20Progress)-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" /></p>
+---
+
+## 📂 Repository Structure
+
+```text
+SOC-Detection-Portfolio/
+│
+├── README.md
+│
+├── projects/
+│   ├── soc-detection-lab/
+│   ├── network-traffic-analysis/
+│   ├── threat-hunting/
+│   ├── soc-automation/
+│   ├── detection-engineering/
+│   └── threat-intelligence/
+│
+├── detection-rules/
+│   ├── sigma/
+│   ├── splunk/
+│   └── kql/
+│
+├── scripts/
+│   ├── powershell/
+│   └── python/
+│
+└── documentation/
+    ├── investigation-reports/
+    └── lab-notes/
+```
+
+---
+
+## 📈 Continuous Learning
+
+Cybersecurity is constantly evolving, and so is this repository.
+
+I will be regularly adding new labs, detection rules, investigation reports, scripts, and technical documentation as I continue developing my SOC and detection engineering skills.
+
+**The objective is simple: Learn. Build. Detect. Investigate. Improve.**
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in connecting with cybersecurity professionals, SOC analysts, threat hunters, and security enthusiasts.
+
+<p>   <a href="https://www.linkedin.com/in/prayuj-acharya/">     <img src="https://img.shields.io/badge/LinkedIn-Prayuj%20Acharya-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />   </a> </p>
+---
+
+\<p align="center">
+&#x20; \<b>⚡ Building skills, one detection at a time.\</b>
+\</p>
