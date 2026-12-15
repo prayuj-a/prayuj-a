@@ -1,0 +1,9 @@
+<!-- Add inside <syscheck> in /var/ossec/etc/ossec.conf on the manager -->
+<directories realtime="yes" check_all="yes">/var/www</directories>
+
+<!-- Vulnerability detection block -->
+<vulnerability-detection>
+  <enabled>yes</enabled>
+  <interval>5m</interval>
+  <run_on_start>yes</run_on_start>
+</vulnerability-detection>

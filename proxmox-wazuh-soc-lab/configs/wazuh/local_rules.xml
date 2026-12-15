@@ -1,0 +1,22 @@
+<!-- /var/ossec/etc/rules/local_rules.xml
+     Test every rule with /var/ossec/bin/wazuh-logtest before restarting the manager. -->
+
+<!-- Detection engineering example: Mimikatz execution (needs Sysmon forwarding) -->
+<group name="local,sysmon,">
+  <rule id="100100" level="12">
+    <if_group>sysmon_event1</if_group>
+    <field name="win.eventdata.image">\\mimikatz\.exe$</field>
+    <description>Mimikatz execution detected</description>
+    <mitre><id>T1003</id></mitre>
+  </rule>
+</group>
+
+<!-- Label my own RDP logons from the Kali operator host. Does not suppress anything. -->
+<group name="local,lab,">
+  <rule id="100110" level="3">
+    <if_sid>60106</if_sid>
+    <field name="win.eventdata.logonType">^10$</field>
+    <field name="win.eventdata.ipAddress">^10\.10\.10\.50$</field>
+    <description>Lab: RDP logon from Kali operator host (10.10.10.50)</description>
+  </rule>
+</group>

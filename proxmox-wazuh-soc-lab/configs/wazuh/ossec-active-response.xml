@@ -1,0 +1,8 @@
+<!-- Add inside <ossec_config> in /var/ossec/etc/ossec.conf on the manager.
+     Rules 5710, 5712, 5716 are SSH brute-force detections. -->
+<active-response>
+  <command>firewall-drop</command>
+  <location>local</location>
+  <rules_id>5710,5712,5716</rules_id>
+  <timeout>600</timeout>
+</active-response>
