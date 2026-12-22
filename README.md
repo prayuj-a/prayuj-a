@@ -1,4 +1,4 @@
-# 👨‍💻 Hello, I'm Prayuj Acharya
+# 👨‍💻 Hello, I'm Prayuj
 
 ### Cybersecurity | SOC Operations | Threat Detection | Security Analytics
 
