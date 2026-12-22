@@ -232,6 +232,6 @@ I'm always interested in connecting with cybersecurity professionals, SOC analys
 <p>   <a href="https://www.linkedin.com/in/prayuj-acharya/">     <img src="https://img.shields.io/badge/LinkedIn-Prayuj%20Acharya-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />   </a> </p>
 ---
 
-\<p align="center">
-&#x20; \<b>⚡ Building skills, one detection at a time.\</b>
-\</p>
+<p align="center">
+&#x20; <b>⚡ Building skills, one detection at a time.</b>
+</p>
