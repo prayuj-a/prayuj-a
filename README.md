@@ -51,89 +51,17 @@ A collection of hands-on labs and projects that I am developing and documenting.
 
 ## 🏠 Featured Lab: Proxmox + Wazuh SOC
 
-### Security Operations | Threat Detection | Investigation | Continuous Learning
-
 ![Proxmox](https://img.shields.io/badge/Platform-Proxmox-E57000?style=for-the-badge)
 ![Wazuh](https://img.shields.io/badge/SIEM-Wazuh-1679A7?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-In%20Progress-d29922?style=for-the-badge)
 
----
+I'm building a home SOC lab to practice **log collection, threat detection, investigation, and incident response** through benign simulations.
 
-### 🎯 My Goal
+**Technologies:** Proxmox VE · pfSense · Ubuntu · Windows Server · Kali Linux · Wazuh
 
-Build a home SOC where I can follow an event from **activity → telemetry → detection → investigation → response**. This project develops my security analyst and threat intelligence skills through practical monitoring, controlled simulations, and clear investigation reports.
+**Current progress:** Infrastructure is ready; troubleshooting the Wazuh indexer installation. Agent enrollment, Sysmon collection, and detection exercises are next.
 
-The work supports my **Security+ studies and future CySA+ preparation**. Each completed exercise will document evidence, findings, limitations, and lessons learned.
-
-### 🗺️ Architecture
-
-```mermaid
-flowchart TD
-    subgraph Platform["Virtual lab · logical overview"]
-        Firewall["Firewall / gateway"] --- Network["Lab network"]
-        Network --- SIEM["Wazuh on Ubuntu"]
-        Network --- Windows["Windows endpoint"]
-        Network --- Linux["Linux test endpoint"]
-        Windows -.->|Planned telemetry| SIEM
-        Linux -.->|Planned telemetry| SIEM
-    end
-```
-
-*Illustrative logical design, not a map of personal-network or remote-access infrastructure. Dotted arrows represent planned telemetry.*
-
-
-### 🚦 Current Progress
-
-*Latest confirmed technical status: mid-December 2026.*
-
-- [x] Deploy Proxmox and the firewall, Ubuntu, Windows, and Linux lab VMs.
-- [x] Configure lab networking and a home-network protection rule.
-- [x] Resolve host memory detection and VM stability problems.
-- [x] Expand the Ubuntu root logical volume.
-- [ ] Resolve the Wazuh indexer installation failure.
-- [ ] Enroll agents and collect endpoint telemetry.
-- [ ] Complete detection and response exercises.
-
-**Current blocker:** the indexer installer fails early. An incomplete package state is suspected, but the cause has not been confirmed.
-
-### 🧪 What I Will Be Doing
-
-| Stage | Exercise | Planned evidence |
-| --- | --- | --- |
-| 1 · Deploy & collect | Complete Wazuh, enroll endpoints, add Sysmon | Healthy components and sample events |
-| 2 · Monitor | File integrity monitoring and vulnerability detection | Explained change alerts and reviewed findings |
-| 3 · Detect & respond | Controlled SSH authentication-failure simulations and automatic blocking | Alerts, response validation, and recovery notes |
-| 4 · Investigate | Benign PowerShell simulations mapped to T1059.001 | Process context, timeline, and detection analysis |
-
-<details>
-<summary>🔭 Explore planned enhancements</summary>
-
-- Custom Wazuh rules and validation with `wazuh-logtest`.
-- Label authorized RDP logons without suppressing telemetry.
-- Firewall log forwarding and detection tuning.
-- VirusTotal enrichment with private-data review.
-- Sigma conversion and controlled Atomic Red Team / Caldera exercises.
-- Segmentation and endpoint-isolation improvements.
-
-These are planned capabilities, not completed results.
-
-</details>
-
-### 🛠️ What Broke / What I Learned
-
-The host initially detected only half of its installed memory. The OOM killer terminated the SIEM VM, making the problem look like guest instability. Reseating the memory resolved the detection issue.
-
-**Lesson:** investigate the virtualization host as well as the guest, and separate confirmed evidence from plausible causes.
-
-### 🛡️ Publication Notes
-
-This portfolio uses role names and documentation-only example addresses. Personal-network addressing, remote-access details, host identifiers, and credentials are omitted. No raw logs or screenshots are included yet.
-
-All exercises use benign or simulated activity on lab systems. The lab is internet-connected, not air-gapped.
-
----
-
-[📂 Explore the Wazuh SOC Lab](https://github.com/prayuj-a/Wazuh_SOC_Lab)
+[📂 Explore the lab: architecture, roadmap, and troubleshooting](https://github.com/prayuj-a/Wazuh_SOC_Lab)
 
 ---
 
