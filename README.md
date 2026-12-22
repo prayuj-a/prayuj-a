@@ -38,7 +38,8 @@ A collection of hands-on labs and projects that I am developing and documenting.
 
 | Project                                                             | Description                                                                      | Status         |
 | ------------------------------------------------------------------- | -------------------------------------------------------------------------------- | -------------- |
-| 🔍 [SOC Detection Lab](https://github.com/prayuj-a/Wazuh_SOC_Lab)               | SIEM deployment, log collection, alert monitoring, and detection engineering.    | 🟡 In Progress |
+| 🔎 [Splunk SOC Investigation Lab](https://github.com/prayuj-a/Splunk_SOC_Lab) | MYDFIR learning, SPL searches, network analysis, and investigation reports. | 🟡 In Progress · Primary Focus |
+| 🔍 [Proxmox + Wazuh SOC Lab](https://github.com/prayuj-a/Wazuh_SOC_Lab)               | SIEM deployment, log collection, alert monitoring, and detection engineering.    | 🟡 In Progress |
 | 🌐 [Network Traffic Analysis](./projects/network-traffic-analysis/) | Network packet analysis, suspicious traffic investigation, and attack detection. | 🔜 Planned     |
 | 🎯 [Threat Hunting Lab](./projects/threat-hunting/)                 | Threat hunting exercises using security logs, indicators, and MITRE ATT&CK.      | 🔜 Planned     |
 | ⚙️ [SOC Automation Lab](./projects/soc-automation/)                 | Security workflow automation and SOAR integrations.                              | 🔜 Planned     |
@@ -46,6 +47,22 @@ A collection of hands-on labs and projects that I am developing and documenting.
 | 🕵️ [Threat Intelligence Lab](./projects/threat-intelligence/)      | IOC research, threat analysis, and adversary behavior investigation.             | 🔜 Planned     |
 
 *Project statuses will be updated as labs are developed and documented.*
+
+---
+
+## 🔎 Current Focus: Splunk SOC Investigation Lab
+
+![Splunk](https://img.shields.io/badge/SIEM-Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
+![VMware](https://img.shields.io/badge/Platform-VMware-607078?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-In%20Progress-d29922?style=for-the-badge)
+
+I'm working through **MYDFIR's SOC Accelerator** and focusing on my VMware-based Splunk lab to develop **SPL searches, network analysis, alert investigation, and incident-reporting skills**.
+
+**Environment:** Windows Server 2016 · Ubuntu 22.04 / Splunk · NetlabVM for Zeek/Suricata · REMnux · FLARE-VM · Wireshark
+
+**Current progress:** Lab VMs are available, Splunk is browser-accessible, apps are installed, and Wireshark is set up. Data collection validation and published investigations are next.
+
+[📂 Follow my Splunk lab: setup, progress, and investigations](https://github.com/prayuj-a/Splunk_SOC_Lab)
 
 ---
 
